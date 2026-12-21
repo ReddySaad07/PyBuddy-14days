@@ -1,4 +1,4 @@
-1. AI Agent vs. Chatbot
+# AI Agent vs. Chatbot
 **An AI agent is an autonomous system that can make decisions, use tools, and take actions to achieve a goal, whereas a chatbot only responds to user prompts with text or voice.** While a chatbot answers questions about booking a flight, an AI agent can actually log in, compare prices, and book the ticket for you.
 
 # Testing Consistency
