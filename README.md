@@ -1,2 +1,2 @@
-# JavaBuddy-14days
-A fully Ai agent based java learning 
+# PyBuddy-14days
+Learning and Building Ai Agents, chatbots,Workflows
