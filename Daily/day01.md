@@ -1,32 +1,23 @@
- # Day 01 — AI and LLM Fundamentals
+1. AI Agent vs. Chatbot
+**An AI agent is an autonomous system that can make decisions, use tools, and take actions to achieve a goal, whereas a chatbot only responds to user prompts with text or voice.** While a chatbot answers questions about booking a flight, an AI agent can actually log in, compare prices, and book the ticket for you.
 
-## 1. What is an AI agent?
-An LLM that uses tools, makes decisions, and completes tasks to reach a goal—not just answers.
+# Testing Consistency
 
-## 2. Chatbot vs. AI agent
-- **Chatbot:** replies.
-- **AI agent:** acts.
+## Google AI
+The first monsoon drops danced against the ancient stones of Konda Reddy Fort, washing away the afternoon's relentless summer heat.
 
-## 3. AI, ML, DL, and Generative AI
-AI > ML > DL > Generative AI. Each is inside the previous one. An agent is built on top of these technologies.
+By the swollen Tungabhadra river, a street vendor handed over a steaming cup of Irani chai, its spiced aroma cutting through the petrichor.
 
-## 4. What does an LLM do?
-It predicts the next token, one token at a time.
+Under a shared blue umbrella, two old friends laughed over hot mirchi bajjis, turning a sudden downpour into their favorite memory of the year.
 
-## 5. How are ChatGPT and Llama trained?
-1. Pre-training on large amounts of text.
-2. Instruction tuning.
-3. Human feedback (RLHF).
+## Meta AI
+The rain finally came to Kurnool after a long hot summer, and the smell of wet earth filled the streets near Kondareddy Buruju.
 
-## 6. Tokens and context window
-- **Token:** a small piece of a word.
-- **Context window:** how much text the model can process at once.
+People ran for shelter under shop roofs, while children laughed and splashed in the puddles without a care.
 
-## 7. What are LLMs bad at?
-They can sound confident but still be wrong. This is called a **hallucination**.
+For a little while, the whole city slowed down, and just listened to the rain.
 
-## 8. A short history
-GPT-2 → GPT-3 → ChatGPT → today's assistants.
+## Bakery Near Montessori Vidya Nagar
+**Question:** What is the name and phone number of the bakery right next to the main gate of Montessori Vidya Nagar in Kurnool?
 
-- **Open models:** Llama, Gemma, Mistral.
-- **Closed models:** GPT, Gemini, Claude.
+**Answer:** The closest retail bakery near Montessori High School (Park Road / Vidya Nagar) is **[Sri Balaji's CAKEWALA](https://www.google.com/search?kgmid=%2Fg%2F11sgcbkp87)** (`079010 66665`), located just down the road at Shop No. 40, 30-1, Park Road.
