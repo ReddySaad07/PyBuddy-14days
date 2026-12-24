@@ -30,13 +30,10 @@ def get_llm(provider=None, model=None, temperature=0.3):
             model=model,
             temperature=temperature
         )
-
     else:
         raise ValueError(
             f"Unsupported provider: {provider}. Use 'groq' or 'ollama'."
         )
-
-
 if __name__ == "__main__":
     llm = get_llm()
     response = llm.invoke("Explain Artificial Intelligence in simple words.")
